@@ -1,0 +1,31 @@
+:root{
+  --bg:#071122;
+  --card:#2059d3; /* ubah card lebih terang */
+  --accent:#ff9f00;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:var(--bg);
+  color:#e6eef6;
+}
+
+/* Card lebih terlihat */
+.card{
+  background:var(--card);
+  padding:16px;
+  border-radius:14px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.6);
+  color:#e6eef6;
+  transition:transform 0.2s, box-shadow 0.2s;
+}
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 32px rgba(0,0,0,0.7);
+}
+
+/* pastikan header, footer, button dan teks juga pakai Poppins */
+.header, .footer, .nav a, .btn, .message, .input, .small{
+  font-family:'Poppins', sans-serif;
+}
